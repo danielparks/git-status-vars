@@ -2,7 +2,7 @@
 
 All notable changes to this project will be documented in this file.
 
-## main branch
+## Release 1.3.1 (2026-11-29)
 
 * Enable [“fat” link time optimization][lto] for release builds. On macOS, the
   resulting binary went from 1.3 MB to 1.0 MB.
