@@ -20,13 +20,13 @@ tracing = "0.1.41"
 tracing-subscriber = "0.3.20"
 
 [target.'cfg(not(windows))'.dependencies]
-duration-str = { version = "0.17.0", default-features = false, features = ["lowercase", "no_calc"] }
-nix = { version = "0.30.1", features = ["signal", "process"] }
+duration-str = { version = "0.21.0", default-features = false, features = ["lowercase", "no_calc"] }
+nix = { version = "0.32.0", features = ["signal", "process"] }
 
 [dev-dependencies]
 assert_cmd = "2.0.7"
 bstr = { version = "1.1.0", default-features = false, features = ["std"] }
-duct = "0.13.6"
+duct = "1.1.2"
 pretty_assertions = "1.3.0"
 regex = "1.7.0"
 target-test-dir = "0.3.0"
