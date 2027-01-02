@@ -4,6 +4,13 @@ All notable changes to this project will be documented in this file.
 
 ## main branch
 
+### Security fixes
+
+* Updated [git2] to avoid a vulnerability ([RUSTSEC-2026-0706]) that likely did
+  not affect git-status-vars.
+
+[RUSTSEC-2026-0706]: https://rustsec.org/advisories/RUSTSEC-2026-0706
+
 ## Release 1.3.1 (2026-11-29)
 
 * Enable [“fat” link time optimization][lto] for release builds. On macOS, the
