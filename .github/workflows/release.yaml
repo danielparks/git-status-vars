@@ -30,7 +30,7 @@ jobs:
       contents: write # To create release
     runs-on: ubuntu-latest
     steps:
-      - uses: danielparks/github-actions/create-release@e0c79c0bb8c0dd546262c519b83d2d13b91e9715 # v1.1.2
+      - uses: danielparks/github-actions/create-release@741b213578dc5402e1e0886e10f5670444f061eb # v1.2.0
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
 
@@ -68,7 +68,7 @@ jobs:
           - target: s390x-unknown-linux-gnu
     runs-on: ${{ matrix.os || 'ubuntu-latest' }}
     steps:
-      - uses: danielparks/github-actions/create-release-artifacts@e0c79c0bb8c0dd546262c519b83d2d13b91e9715 # v1.1.2
+      - uses: danielparks/github-actions/create-release-artifacts@741b213578dc5402e1e0886e10f5670444f061eb # v1.2.0
         with:
           target: ${{ matrix.target }}
           token: ${{ secrets.GITHUB_TOKEN }}
